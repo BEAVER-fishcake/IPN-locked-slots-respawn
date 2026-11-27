@@ -1,5 +1,5 @@
 From 543953eace2e26b9f87acef86ba393bb3ce74507 Mon Sep 17 00:00:00 2001
-From: BEAVER-awa <BEAVER-awa@users.noreply.github.com>
+From: BEAVER-fishcake <BEAVER-fishcake@users.noreply.github.com>
 Date: Sun, 15 Nov 2026 17:13:21 +0800
 Subject: [PATCH] Restart the locked slots init delay after respawn
 
